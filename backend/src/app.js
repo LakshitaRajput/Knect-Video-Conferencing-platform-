@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import {createServer} from "node:http";
@@ -21,7 +22,11 @@ app.get("/home", (req,res) => {
 });
 
 const start = async () => {
-        const connectionDb = await mongoose.connect("mongodb+srv://lakshita9969_db_user:Kunj%409876@cluster0.l7iklzk.mongodb.net/")
+        const mongoUri = process.env.MONGODB_URI;
+        if (!mongoUri) {
+            throw new Error("MONGODB_URI is not set. Add it to backend/.env or your hosting provider's environment variables.");
+        }
+        const connectionDb = await mongoose.connect(mongoUri);
         // await mongoose.connect("mongodb://localhost:27017/mern-chat-app");
         console.log(`Mongo connected db host: ${connectionDb.connection.host}`);
         server.listen(app.get("port"), () => {

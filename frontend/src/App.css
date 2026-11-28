@@ -1,0 +1,79 @@
+.landingPageContainer{
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(90deg, #e8439a 0%, #f13e67 34%, #f1463d 56%, #f17720 80%, #f5a800 100%);
+  color: #fff;
+}
+
+.landingPageContainer nav {
+  display: flex;
+  align-items: center;
+  min-height: 4.5rem;
+  padding: 0 2rem; 
+  justify-content: space-between;
+}
+
+.landingPageContainer nav h2 {  
+  font-size: 1.8rem;
+  /* font-weight: 500; */
+}
+.landingPageContainer nav .navlist  {  
+  display: flex;
+  gap: 1.6rem;
+}
+
+.landingMainContainer{
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 3rem;
+  height: 80vh;
+  align-items: center;
+}
+
+.landingMainContainer > div:nth-child(1){
+  font-size: 1.5rem;
+}
+.landingMainContainer > div:nth-child(1) div[role='button']{
+  background: yellow;
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 20px;
+  margin-top: 1.9rem;  
+}
+.landingMainContainer > div:nth-child(1) div[role='button'] a{
+  text-decoration: none;
+  color: black; 
+  font-size: 1.7rem;
+}
+.landingMainContainer > div:nth-child(2) img{
+  height: 70vh;
+  width: auto;
+}
+.navBar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline:  20px;
+  text-align: center;
+}
+.meetContainer{
+  display: flex;
+  padding-inline: 20px;
+  height: 80vh;
+  gap: 10vw;
+  justify-content: center;
+}
+.leftPanel{
+  height: 100%;
+  align-items: center;
+  display: flex;
+}
+.rightPanel{
+  align-items: center;
+  display: flex;
+}
+.rightPanel > img{
+  width: 30vw;
+  height: auto;
+  border-radius: 20px;
+}

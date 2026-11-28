@@ -1,0 +1,135 @@
+.lobbyContainer{
+    margin-left: 2rem;
+    margin-top: 0.8rem;
+}
+.lobbyContainer h1{
+    margin-bottom: 1rem;
+}
+.lobbyContainer Button{
+    margin-left: 1rem;
+    height: 10vh;
+}
+.lobbyContainer video{
+    margin-top: 1rem;
+    height: 70vh;
+}
+.meetVideoContainer{
+    position: relative;
+    height : 100vh;
+    background: rgba(0, 0, 0, 0.687)
+}
+.buttonContainers{
+    position: absolute;
+    bottom: 0;
+    width: 100vw;
+    text-align: center;
+    z-index: 2;
+}
+.buttonContainers svg{
+    font-size: 3rem;
+}
+.lobbyButtonContainers{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+}
+.lobbyButtonContainers svg{
+    font-size: 3rem;
+}
+.conferenceView{
+    position: absolute;
+    inset: 12px 12px 90px;
+    display: grid;
+    grid-template-columns: repeat(var(--grid-column-count), minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    gap: 12px;
+    min-height: 0;
+    z-index: 1;
+}
+.conferenceViewWithChat{
+    right: calc(30vw + 2rem);
+}
+.videoTile{
+    grid-column: var(--tile-column) / span 2;
+    grid-row: var(--tile-row);
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    background: #161616;
+    border-radius: 10px;
+}
+.videoTile video{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+.chatRoom{
+    position: absolute;
+    height: 90vh;
+    right: 0;
+    background: white;
+    border-radius: 20px;
+    width: 30vw;
+    padding-inline: 20px;
+    margin-right: 1rem;
+    margin-top: 0.8rem;
+    z-index: 2;
+}
+.chatContainer{
+    position: relative;
+    height: 100%;
+    
+}
+.chattingDisplay{
+    height: calc(100% - 140px);
+    overflow-y: auto;
+    padding: 8px 0;
+}
+.chatMessage{
+    overflow-wrap: anywhere;
+    margin-bottom: 12px;
+}
+.chatMessage p{
+    margin: 4px 0 0;
+}
+.chattingArea{
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+.chattingArea > div{
+    flex: 1;
+}
+
+@media (max-width: 700px){
+    .chatRoom{
+        top: 12px;
+        right: 0;
+        width: calc(100% - 2rem);
+        height: 42vh;
+        margin: 0 1rem;
+    }
+    .conferenceView{
+        inset: 12px 8px 84px;
+        grid-template-columns: minmax(0, 1fr);
+        grid-auto-rows: minmax(35vh, 1fr);
+        overflow-y: auto;
+    }
+    .conferenceViewWithChat{
+        top: calc(42vh + 24px);
+    }
+    .videoTile{
+        grid-column: 1 / -1;
+        grid-row: auto;
+        min-height: 35vh;
+    }
+}
